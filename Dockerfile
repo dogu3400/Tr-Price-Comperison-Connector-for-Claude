@@ -5,4 +5,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY server.py .
 ENV PORT=8000
 EXPOSE 8000
-CMD ["python", "server.py", "--http"]
+CMD ["sh", "-c", "python server.py --http --port ${PORT}"]

@@ -1,5 +1,7 @@
 """Offline parser tests with synthetic HTML (no network). Run: python test_parsers.py"""
 import json
+import os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 import server as s
 
 AKAKCE_HTML = """
